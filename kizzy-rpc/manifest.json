@@ -1,0 +1,14 @@
+{
+  "name": "Kizzy RPC (Custom + Console)",
+  "description": "Custom RPC editor and Console RPC catalog.",
+  "authors": [
+    {
+      "name": "Guizx-098"
+    }
+  ],
+  "main": "index.js",
+  "vendetta": {
+    "icon": "img_game_controller"
+  },
+  "hash": "6982149b9cb0fff70679b0b9357b26bfe346b3e1d6e56f73d5d7e662a0f8a8d2"
+}
