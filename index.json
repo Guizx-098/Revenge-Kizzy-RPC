@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "name": "Guizx Kizzy RPC",
+  "description": "Custom RPC e Console RPC para Revenge",
+  "icon": "GameControllerIcon",
+  "plugins": {
+    "dev.guizx.kizzyrpc": {
+      "name": "Kizzy RPC (Custom + Console)",
+      "description": "Custom RPC editor e catálogo Console RPC.",
+      "icon": "GameControllerIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://guizx-098.github.io/Revenge-Kizzy-RPC/pool/dev.guizx.kizzyrpc@1.0.0.zip",
+          "sha256": "71c86197b049b2d3d5f6e33633d2609a7c49ca82c9d5ceae539cbbbfef3c9370",
+          "size": 6709,
+          "dependencies": {
+            "revenge.api": {
+              "version": ">=1"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    }
+  }
+}
