@@ -397,4 +397,4 @@
 
   return exports;
 
-})({}, window.React, vendetta.metro, vendetta.metro.common, vendetta.plugin, vendetta.storage);
+})({}, vendetta.metro.common.React, vendetta.metro, vendetta.metro.common, vendetta.plugin, vendetta.storage);
