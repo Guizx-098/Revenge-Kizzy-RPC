@@ -1,4 +1,4 @@
-var KizzyRPC = (function (exports, React, metro, common, plugin, storage) {
+(function (exports, React, metro, common, plugin, storage) {
   'use strict';
 
   const logger = console;
