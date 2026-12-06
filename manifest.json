@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "id": "dev.guizx.kizzyrpc",
+  "name": "Kizzy RPC (Custom + Console)",
+  "author": "Guizx-098",
+  "description": "Custom RPC editor and Console RPC catalog, adapted for Revenge.",
+  "icon": "GameControllerIcon",
+  "version": "1.0.0",
+  "dependencies": {
+    "revenge.api": { "version": ">=1" },
+    "discord": { "version": "*" }
+  },
+  "dist": { "script": "index.js" }
+}
